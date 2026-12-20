@@ -1,2 +1,2 @@
 # Isolated connector write test
-Created.
+Created and edited.
